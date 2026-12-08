@@ -5,6 +5,8 @@
 > 一个约 100 行的 agent skill，给 [mattpocock/skills](https://github.com/mattpocock/skills)
 > 的 `grill → spec → tickets → implement` 链提供入口与门禁。
 
+🎬 **90 秒介绍片**：[我说了句「开坑」，它把我盘问了 20 分钟](https://www.bilibili.com/video/BV1Vz486GEVf/)
+
 ---
 
 ## 它解决的问题
